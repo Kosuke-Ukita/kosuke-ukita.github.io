@@ -11,19 +11,19 @@
     "cv:pdf": "node scripts/build-cv-pdf.mjs"
   },
   "dependencies": {
-    "@nuxt/icon": "^2.2.1",
+    "@nuxt/icon": "^2.6.3",
     "better-sqlite3": "^12.6.2",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.0",
     "vue": "^3.5.28",
-    "vue-router": "^4.6.4"
+    "vue-router": "^4.6.5"
   },
   "devDependencies": {
     "@modyfi/vite-plugin-yaml": "^1.1.1",
-    "@nuxt/content": "^3.16.2",
+    "@nuxt/content": "^3.17.0",
     "@nuxtjs/sitemap": "^7.6.0",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@tailwindcss/typography": "^0.5.19",
-    "playwright": "1.64.1",
+    "playwright": "1.65.1",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0"
   },
