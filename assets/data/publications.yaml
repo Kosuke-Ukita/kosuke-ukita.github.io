@@ -15,7 +15,7 @@
     - name: Slides
       url: "/assets/slides/SAES2026.pdf"
   cite: |
-    @inproceedings{
+    @article{
     }
 
 - title: 拡散モデルを用いた人間行動モーションデータからの写実的な映像生成
