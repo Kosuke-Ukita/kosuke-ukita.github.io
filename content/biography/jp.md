@@ -6,7 +6,7 @@ title: Biography
 
 [浮田 嵩祐](https://kosuke-ukita.github.io/)は現在，[九州工業大学大学院情報工学府](https://www.iizuka.kyutech.ac.jp/)の博士後期課程（D1）に在籍し，[大北研究室](http://www.alp.ai.kyutech.ac.jp/tsuyoshi/index.html)にて深層学習および生成モデルの研究に従事している．
 
-[次世代研究者挑戦的研究プログラム（SPRING）](https://www.ccr.kyutech.ac.jp/dc_support/spring)の支援を受け，主にFlow MatchingやDiffusion Modelsの計算効率化，推論の高速化，および表現学習の基盤理論に関心を持つ．
+[次世代研究者挑戦的研究プログラム（SPRING）](https://www.ccr.kyutech.ac.jp/dc_support/spring)の支援を受け，主にFlow MatchingやDiffusion Modelsの推論効率化，センサデータを用いた事前学習，および学習ダイナミクスに関心を持つ．
 
 最近の成果として，認識性能と生成品質の両立を目的としたセンサ基盤モデルを提案し，[AISTATS 2026](https://virtual.aistats.org/)での[Spotlight発表（採択率上位3%）](https://virtual.aistats.org/virtual/2026/spotlight/13338)や，Flow Matchingの推論速度半減を達成し，[PAKDD 2026](https://www.pakdd2026.org/)でのOral発表（[Student Travel Award受賞](https://www.pakdd2026.org/awardees#:~:text=Kosuke%20Ukita%20(Kyushu%20Institue%20of%20Technology))）を行う．
 
@@ -24,6 +24,6 @@ title: Biography
 
 2026年，同大学大学院 博士後期課程に進学．進学後まもなく，修士課程での研究成果が[AISTATS 2026](https://virtual.aistats.org/)においてSpotlight（採択率上位3%）として発表された．また，[次世代研究者挑戦的研究プログラム（SPRING）](https://www.ccr.kyutech.ac.jp/dc_support/spring)の支援を受け，Flow Matchingの推論効率化をさらに推進し，Unified Path CFGを提案する論文を[PAKDD 2026](https://www.pakdd2026.org/)にてOral発表し，[Student Travel Awardを受賞](https://www.pakdd2026.org/awardees#:~:text=Kosuke%20Ukita%20(Kyushu%20Institue%20of%20Technology))した．
 
-現在は，Flow Matchingの理論的基盤の深化と，深層学習における学習ダイナミクスの解明にも強い関心を持つ．特に，Grokking（収束後に汎化性能が突然向上する現象）に代表されるような，ニューラルネットワーク内部で起きる理解への相転移等の学習ダイナミクスに着目している．条件付き生成プロセスを学習の観察・制御手段として活用することで，こうした急激な構造変化がいつ・なぜ起きるのかを定量的に捉えることを目指している．生成モデルと学習理論の交差点に，未解明の豊かな問いが眠っていると考えている．
+現在は，生成AIの効率化と学習ダイナミクスの解明を軸に研究を進めている．具体的には，センサデータを用いた事前学習・基盤モデルの構築に加え，画像生成における推論効率の向上や，拡散・フロー言語モデルにおける並列生成の効率化に取り組んでいる．生成モデルの計算効率と学習時の振る舞いの両面から，実用的かつ理論的に見通しのよい手法を探求している．
 
-研究以外では，新しいアルゴリズムの実装や数学的証明の追跡を趣味として楽しんでいる．AI開発を取り巻く環境が急速に変化し，コードを自ら書く機会は以前より減りつつあるが，感覚を研ぎ澄ませるために，GitHubで高く評価されているプロジェクトのコードを文学作品を読むように丁寧に読み込むことを習慣としている．優れたコードには，論文と同様に著者の思想と設計哲学が宿ると感じている．
+研究以外では，AIエージェントを活用していかに信頼性の高いソフトウェア開発を行うかを探求している．自らコードを書くことから，エージェントとの協働による設計・検証の仕組みづくりへと関心が移りつつある．またガジェット好きでもあり，マウスやキーボードの操作性を大幅に改善する自作ソフトウェアの開発など，日々の作業環境を自分好みに作り込むことも楽しんでいる．
